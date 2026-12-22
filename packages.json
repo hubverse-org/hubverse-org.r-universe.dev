@@ -67,6 +67,6 @@
     {
         "package" : "zoltr",
         "url" : "https://github.com/reichlab/zoltr",
-        "branch" : "*release"
+        "branch" : "v1.0.2"
     }
 ]
