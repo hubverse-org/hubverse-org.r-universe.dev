@@ -63,5 +63,10 @@
         "package" : "hubStyle",
         "url" : "https://github.com/hubverse-org/hubStyle",
         "branch" : "*release"
+    },
+    {
+        "package" : "zoltr",
+        "url" : "https://github.com/reichlab/zoltr",
+        "branch" : "v1.0.2"
     }
 ]
